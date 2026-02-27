@@ -1,0 +1,70 @@
+body{
+    background-color: black;
+}
+
+.px-6{
+    padding-inline: 13%;
+}
+
+/* Film dizi content bölümü */
+.oynat{
+    width: 15%;
+    height: 10%;
+    background-color: black;
+    border: 1px solid white;
+    position: absolute;
+    right: 4%;
+    bottom: 4%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.uc-nokta {
+    white-space: nowrap; 
+    overflow: hidden;         
+    text-overflow: ellipsis;  
+}
+
+.w-40{
+    width: 40%;
+}
+
+@media screen and (max-width:800px){
+    .w-40{
+        width: 50%;
+    }
+
+    .w-75{
+        width: 100% !important;
+    }
+}
+
+@media screen and (max-width:550px){
+    .w-40{
+        width: 70%;
+    }
+
+    .fs-3{
+        font-size: 20px !important;
+    }
+
+    .navbar-logo-img{
+        width: 150px;
+    }
+}
+
+@media screen and (max-width:360px){
+    .kucuk-ekran{
+        width: 100% !important;
+    }
+
+    .kucuk-logo{
+        width: 100%;
+    }
+
+    .w-40{
+        width: 100%;
+    }
+
+}
